@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1705 条
+  拿到 1800 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -17,7 +17,7 @@
   [OK] KERN Microtechnik GmbH (personio)
   [失败] BBG GmbH & Co. KG (personio): HTTPError 404 Client Error: Not Found for url: https://bbg.jobs.personio.de/xml
   [OK] Sitec Aerospace GmbH (recruitee)
-  [OK] Planatol GmbH (recruitee)
+  [失败] Planatol GmbH (recruitee): HTTPError 503 Server Error: Service Unavailable for url: https://planatol.recruitee.com/api/offers/
   [OK] Turner & Townsend GmbH (smartrecruiters)
   [OK] AERO-Bildungs GmbH (lever)
   [OK] Steadforce GmbH (personio)
@@ -31,17 +31,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1307 条
+  拿到 1298 条
 
-过滤后 57 / 3012 条符合关键词+地点
+过滤后 48 / 3098 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 14 条(宽松模式,其余保留)
+IG Metall 雇主命中 17 条(宽松模式,其余保留)
 
-★ 新职位 5 条
-  · Senior Hardware Project Manager (All genders) — Skdse
-  · Client Success Senior Manager (m/f/d) — gympass
-  · Lead Product Manager, AI (m/f/d) — autoscout24
-  · Engineering Manager (all genders) — Wemolo
-  · Senior Paid Social Manager — tide
+★ 新职位 27 条
+  · Strategischer Produktmanager (m/w/d) Eigenmarken – Produkten — Updike eCom GmbH
+  · Senior Paid Social Manager — Spread Group
+  · Native Advertising Manager (gn) — Everlife GmbH (November)
+  · (Senior) Manager - Automotive & Digitalization (f/m/x) — accilium Group GmbH
+  · (Senior) Product Manager | Full Time (m/w/d) — CONROO GmbH
+  · Product Manager - UK Emerging Payments — 541
+  · Principal Project Manager — nCino, Inc.
+  · Freelance Product Manager – AI for Quality & Regulatory — Acodis AG
+  · Forward Deployed Engineering Manager — Auterion
+  · Kanzleimanager (m/w/d) — Brinkdoor Ltd., London, Zweign
+  · Technical Product Owner Matrix (m/f/d) — Famedly GmbH
+  · Product Manager Healthcare (m/w/d) — Famedly GmbH
+  · Projektleiter:in Elektro (Ladenbau) — Frey + Cie Elektro AG
+  · Projektleiter (m/w/d) – Batteriegroßspeicher (BESS) — ju:niz Energy GmbH
+  · Business Automation & AI Manager (all genders) — Foodji GmbH
+  …另有 12 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
