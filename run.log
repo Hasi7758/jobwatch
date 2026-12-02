@@ -17,7 +17,7 @@
   [OK] KERN Microtechnik GmbH (personio)
   [失败] BBG GmbH & Co. KG (personio): HTTPError 404 Client Error: Not Found for url: https://bbg.jobs.personio.de/xml
   [OK] Sitec Aerospace GmbH (recruitee)
-  [失败] Planatol GmbH (recruitee): HTTPError 503 Server Error: Service Unavailable for url: https://planatol.recruitee.com/api/offers/
+  [OK] Planatol GmbH (recruitee)
   [OK] Turner & Townsend GmbH (smartrecruiters)
   [OK] AERO-Bildungs GmbH (lever)
   [OK] Steadforce GmbH (personio)
@@ -31,28 +31,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1298 条
+  拿到 1299 条
 
-过滤后 48 / 3098 条符合关键词+地点
+过滤后 45 / 3099 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 17 条(宽松模式,其余保留)
+IG Metall 雇主命中 14 条(宽松模式,其余保留)
 
-★ 新职位 27 条
-  · Strategischer Produktmanager (m/w/d) Eigenmarken – Produkten — Updike eCom GmbH
-  · Senior Paid Social Manager — Spread Group
-  · Native Advertising Manager (gn) — Everlife GmbH (November)
-  · (Senior) Manager - Automotive & Digitalization (f/m/x) — accilium Group GmbH
-  · (Senior) Product Manager | Full Time (m/w/d) — CONROO GmbH
-  · Product Manager - UK Emerging Payments — 541
-  · Principal Project Manager — nCino, Inc.
-  · Freelance Product Manager – AI for Quality & Regulatory — Acodis AG
-  · Forward Deployed Engineering Manager — Auterion
-  · Kanzleimanager (m/w/d) — Brinkdoor Ltd., London, Zweign
-  · Technical Product Owner Matrix (m/f/d) — Famedly GmbH
-  · Product Manager Healthcare (m/w/d) — Famedly GmbH
-  · Projektleiter:in Elektro (Ladenbau) — Frey + Cie Elektro AG
-  · Projektleiter (m/w/d) – Batteriegroßspeicher (BESS) — ju:niz Energy GmbH
-  · Business Automation & AI Manager (all genders) — Foodji GmbH
-  …另有 12 条
+★ 新职位 17 条
+  · Business Development Manager:in B2B (m/w/d) – Weiterbildung  — DataSmart Point GmbH
+  · Projektmanager:in Kanzlei-Digitalisierung & Software-Einführ — Pennylane SAS
+  · Technical Product Manager - GNSS-Denied Navigation  (All Gen — Skdse
+  · Software Release Manager (All Genders) — Skdse
+  · Customer Onboarding Manager (m/w/d) - 100% Remote — ibelsa GmbH
+  · Senior Project Manager — INDG
+  · Projektleiter (m/w/d) Customer Service | 100 % remote — hey contact heroes GmbH
+  · Marketplace Manager/in mit Fokus Amazon (m/w/d) — Adsmasters GmbH
+  · Senior Amazon Advertising Manager (m/w/d) — Adsmasters GmbH
+  · Product Manager (m/f/d) — leasingmarkt
+  · Product Manager - UK Emerging Payments — Form3
+  · Product Manager (m/f/d) — autoscout24
+  · Senior Paid Media Manager:in (m/w/d) — We Are Social 1
+  · (Senior) M&A Manager Healthcare (w/m/d) — Right Search
+  · Engagement Manager SMB — Legora
+  …另有 2 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
