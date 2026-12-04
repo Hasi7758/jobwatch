@@ -25,34 +25,34 @@
   [OK] Knorr-Bremse (successfactors)
   [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
-  [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
+  [HR4YOU:Rodenstock GmbH] 增量(17个已知 + 前探40),共 57 次请求
   [OK] Rodenstock GmbH (hr4you)
   [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1301 条
+  拿到 1298 条
 
-过滤后 47 / 3101 条符合关键词+地点
+过滤后 67 / 3098 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 14 条(宽松模式,其余保留)
+IG Metall 雇主命中 15 条(宽松模式,其余保留)
 
-★ 新职位 21 条
-  · Senior Project Manager (m/f/d) — Agilerobotsse
-  · Senior Product Manager — Neuverge Tron
-  · Senior Supply Chain Product Manager (Projekteinkauf) - (m/f/ — TYTAN Technologies GmbH
-  · Technical Program Manager - Data & Context Model — celonis
-  · Senior Product Manager (m/w/d) — Skalar
-  · Solutions Delivery Manager - German Fluency — Zip
-  · Lead Product Manager-Fleet Vertical (Europe) — chargepoint
-  · Technology Alliances Manager — Artemis
-  · Senior Product Manager (m/w/d) — Skalar
-  · Product Manager for Graph Intelligence Platform Security — neo4j
-  · Engineering Manager EU/UK (m/f/x) — Makersite GmbH
-  · Lead Product Manager — tide
-  · Technical Product Manager, P2P Core (100% Remote) — Tether Operations Limited
-  · Legal Operations and Contracts Manager — XBOW
-  · Business Development Manager - Zentral- & Norddeutschland (m — Surplex GmbH
-  …另有 6 条
+★ 新职位 34 条
+  · Senior Manager – Business Development (f/m/d) — Munich Electrification
+  · SPAR Research Manager — Kairos Project
+  · Kaufmännischer Assetmanager (m/w/d) im Bereich Erneuerbare E — VISPIRON GmbH
+  · Lead Product Owner — Wpp
+  · Software Engineering Manager - Search Relevance - Elasticsea — Elastic
+  · Projektleiter (gn) — Jupiter Elevate
+  · Technischer Projektleiter / Bauleiter (gn) in Teilzeit — Jupiter Elevate
+  · Business Development Manager Peppol (all genders) 100% Homeo — fino data services GmbH
+  · Freelancer Project Manager / Business Analyst (all genders) — Vexcash AG
+  · Senior Capture Manager – Defence Technology (m/f/d) — GETHR
+  · Accounting Manager — Engagedmd
+  · Lead Product Manager, Go-to-Market — Haut Ai
+  · AI Manager (m/w/d) — Cyrus Digital GmbH
+  · AI Operations Manager (m/w/d) — Cyrus Digital GmbH
+  · Senior Product Manager — Affirm
+  …另有 19 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
