@@ -31,28 +31,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1298 条
+  拿到 1300 条
 
-过滤后 67 / 3098 条符合关键词+地点
+过滤后 60 / 3100 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 15 条(宽松模式,其余保留)
+IG Metall 雇主命中 14 条(宽松模式,其余保留)
 
-★ 新职位 34 条
-  · Senior Manager – Business Development (f/m/d) — Munich Electrification
-  · SPAR Research Manager — Kairos Project
-  · Kaufmännischer Assetmanager (m/w/d) im Bereich Erneuerbare E — VISPIRON GmbH
-  · Lead Product Owner — Wpp
-  · Software Engineering Manager - Search Relevance - Elasticsea — Elastic
-  · Projektleiter (gn) — Jupiter Elevate
-  · Technischer Projektleiter / Bauleiter (gn) in Teilzeit — Jupiter Elevate
-  · Business Development Manager Peppol (all genders) 100% Homeo — fino data services GmbH
-  · Freelancer Project Manager / Business Analyst (all genders) — Vexcash AG
-  · Senior Capture Manager – Defence Technology (m/f/d) — GETHR
-  · Accounting Manager — Engagedmd
-  · Lead Product Manager, Go-to-Market — Haut Ai
-  · AI Manager (m/w/d) — Cyrus Digital GmbH
-  · AI Operations Manager (m/w/d) — Cyrus Digital GmbH
-  · Senior Product Manager — Affirm
-  …另有 19 条
+★ 新职位 25 条
+  · Procurement Manager — Proxima Fusion GmbH
+  · 🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Re — ANGEHEUERT GmbH
+  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
+  · Senior Engineering Manager - Platform Infrastructure — Elastic
+  · Engineering Manager - Data Engineering - Paris — shifttechnology
+  · 📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ S — ANGEHEUERT GmbH
+  · 📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ S — ANGEHEUERT GmbH
+  · 📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ S — ANGEHEUERT GmbH
+  · Senior Manager, Commercial Sourcing & Contracts — Bridgebio
+  · (Senior) Product Manager Payments – Finion Pay (m/f/d) — Sport Alliance GmbH
+  · Engineering Manager, Business Technology  (m/f/d) — autoscout24
+  · Senior Product Manager  H/F — capco
+  · Manager - Data Management H/F — capco
+  · (Senior) Project Lead / Operations Manager (m/f/d) | German  — Yoummday
+  · Business Automation & AI Manager (all genders) — Foodji GmbH
+  …另有 10 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
