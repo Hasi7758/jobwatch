@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1800 条
+  拿到 1796 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -27,31 +27,32 @@
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(17个已知 + 前探40),共 57 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [OK] NCR GmbH (workday)
+  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1304 条
+  拿到 1311 条
 
-过滤后 53 / 3104 条符合关键词+地点
+过滤后 56 / 3107 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 14 条(宽松模式,其余保留)
+IG Metall 雇主命中 16 条(宽松模式,其余保留)
 
-★ 新职位 15 条
-  · Marketplace Manager (m/w/d) — yfood Labs GmbH
-  · (Senior) Product Manager | Full Time (m/w/d) — CONROO GmbH
-  · Engineering Manager — Finom
-  · (Senior) E-Commerce Content & Merchandising Manager (m/w/d) — yfood Labs GmbH
-  · Senior Performance Manager SEA (m/w/d) — yfood Labs GmbH
-  · Event & Trade Show Manager — Nextcloud
-  · Transaction Manager (m/w/d) (80%) — FASE
-  · Engineering Manager – Robot Intelligence — RobCo
-  · Product Manager - UK Emerging Payments — Form3
-  · Projektleitung Versicherungs-Software (all Genders) — Global Side Gmbh
-  · (Senior) Operations Manager in Remote E-Commerce Agentur (m/ — Evolve Digital GmbH
-  · Expansion Manager (m/w/d) Standorte & Kursbetrieb, Teilzeit — EPHIA Medical GmbH
-  · Senior Business Development Manager – C2B & Retail (f/m/x) — Auto1Group
-  · (Senior) Operations Manager in Remote E-Commerce Agentur (m/ — Evolve Digital GmbH
-  · Senior Investor Relations Manager (m/w/d) — Knorr-Bremse
+★ 新职位 16 条
+  · Senior Product Manager Growth (f/m/d) — Trusted Shops SE (DE)
+  · Microsoft Principle Project Manager (m/w/d) — mi.ro Personalvermittlung
+  · IT-Krisenmanager (all genders) gesucht: Bring Großprojekte z — mi.ro Personalvermittlung
+  · Senior IT-Projectmanager (all genders): Microsoft-Großprojek — mi.ro Personalvermittlung
+  · Project Manager SAP (m/w/d) - fully remote — Roadsurfer
+  · Principal Configuration Manager — The Exploration Company
+  · Lead Product Manager-Fleet Vertical (Europe) — chargepoint
+  · Senior Manager, Global Procurement (Materials) — Quince
+  · (Senior) People & Talent Manager in Teil- oder Vollzeit (f/m — Predium Technology GmbH
+  · Workflow Automation Manager (m/w/d) — New Flag GmbH
+  · Senior Manager, Global Procurement (Materials) — Quince
+  · Senior Manager, Global Procurement (Materials) — Quince
+  · Senior Site Contracts Manager - FSP — Precisionmedicinegroup
+  · Product Manager — Tacto
+  · Curriculum Manager - Software Engineering — Datacamp
+  …另有 1 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
