@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1796 条
+  拿到 1800 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,7 +23,6 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
-  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(17个已知 + 前探40),共 57 次请求
   [OK] Rodenstock GmbH (hr4you)
@@ -31,28 +30,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1311 条
+  拿到 1310 条
 
-过滤后 56 / 3107 条符合关键词+地点
+过滤后 66 / 3110 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 16 条(宽松模式,其余保留)
+IG Metall 雇主命中 17 条(宽松模式,其余保留)
 
-★ 新职位 16 条
-  · Senior Product Manager Growth (f/m/d) — Trusted Shops SE (DE)
-  · Microsoft Principle Project Manager (m/w/d) — mi.ro Personalvermittlung
-  · IT-Krisenmanager (all genders) gesucht: Bring Großprojekte z — mi.ro Personalvermittlung
-  · Senior IT-Projectmanager (all genders): Microsoft-Großprojek — mi.ro Personalvermittlung
-  · Project Manager SAP (m/w/d) - fully remote — Roadsurfer
-  · Principal Configuration Manager — The Exploration Company
-  · Lead Product Manager-Fleet Vertical (Europe) — chargepoint
-  · Senior Manager, Global Procurement (Materials) — Quince
-  · (Senior) People & Talent Manager in Teil- oder Vollzeit (f/m — Predium Technology GmbH
-  · Workflow Automation Manager (m/w/d) — New Flag GmbH
-  · Senior Manager, Global Procurement (Materials) — Quince
-  · Senior Manager, Global Procurement (Materials) — Quince
-  · Senior Site Contracts Manager - FSP — Precisionmedicinegroup
-  · Product Manager — Tacto
-  · Curriculum Manager - Software Engineering — Datacamp
-  …另有 1 条
+★ 新职位 30 条
+  · Founding Customer Value Manager (m/w/d) — alago
+  · Senior Customer Operations Manager (m/w/d) – Vollzeit, deuts — Hrmony GmbH
+  · AI Operations Manager (m/w/d) — Cyrus Digital GmbH
+  · AI Manager (m/w/d) — Cyrus Digital GmbH
+  · Expansion Manager, DACH — Hubber Limited
+  · Security Operations Manager — Joko
+  · IT Operations Manager — Joko
+  · Expansion Manager — Hubber Limited
+  · Senior Customer Service Operations & Enablement Manager (m/f — Hilobyaktiia
+  · Product Manager M365 (Freelancer) — Xebiadach
+  · Data Engineering Manager — All Your BI
+  · Influencer Manager (m/w/d) für Reality & Entertainment Talen — Mediafive GmbH
+  · Engineering Manager, Search Engine (all genders) — Distribusion Technologies
+  · Staff Product Manager – Firefox Enterprise — mozilla
+  · Business Automation & AI Manager (all genders) — Foodji GmbH
+  …另有 15 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
