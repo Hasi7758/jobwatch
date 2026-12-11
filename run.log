@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1791 条
+  拿到 1800 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -25,34 +25,34 @@
   [OK] Knorr-Bremse (successfactors)
   [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
-  [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
+  [HR4YOU:Rodenstock GmbH] 增量(17个已知 + 前探40),共 57 次请求
   [OK] Rodenstock GmbH (hr4you)
   [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1310 条
+  拿到 1322 条
 
-过滤后 69 / 3101 条符合关键词+地点
+过滤后 66 / 3122 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 16 条(宽松模式,其余保留)
+IG Metall 雇主命中 18 条(宽松模式,其余保留)
 
-★ 新职位 17 条
-  · Revenue Operations Manager: CRM & Automatisierung (m/w/d) — Silvernova GmbH
-  · Associate Principal Product Manager, Process Management — celonis
-  · QA Manager (m/w/d) — Rohlik
-  · B2B Business Development Manager, DACH — Rohlik
-  · Senior Product Manager — nearform
-  · Senior Product Manager, Billing Engine & Platforms Monetizat — gitlab
-  · Engineering Manager, Switchboard — gitlab
-  · Data Centre Site Manager — Nebius
-  · Product Manager KI für Steuerkanzleien (all genders) - 100%  — fino data services GmbH
-  · HSE Manager (m/w/d) — MY Humancapital GmbH
-  · Senior SEA Manager (all genders) — Holidu
-  · Senior Manager, Fraud Analytics, OM, UK/EU — tide
-  · Technical Program Manager - Software — tensordyne
-  · Senior E-Commerce & Funnel Manager (CRO) (m/w/d) · Remote — Evolve Digital GmbH
-  · CRM Manager (Klaviyo) | 100 % Remote (m/w/d) — Bendt Brothers
-  …另有 2 条
+★ 新职位 21 条
+  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
+  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
+  · Business Development Manager:in — VF Nutrition GmbH
+  · Forward Deployed Engineering Manager — Auterion
+  · Solutions Manager - German Fluency — Zip
+  · Manager GxP & Digital Transformation | Life Sciences (all ge — AdEx Beratungs GmbH
+  · AI & Project Manager (m/w/d) — Alphapet Ventures GmbH
+  · Software Engineering Manager - Search Relevance - Elasticsea — Elastic
+  · Accounting Manager – Accounts Payable (all genders) — Glow25
+  · Store Manager (w/m/d) — Mmaah Berlin GmbH
+  · Qualitätsmanager/in (m/w/d) im Customer Service mit 100% Hom — hey contact heroes GmbH
+  · Senior Business Development Manager (m/w/d) Software Enginee — Windhoff Group
+  · Delivery Manager (m/w/d) — FourEnergy GmbH
+  · Senior Program Manager (Product Development) — Vertical Compute
+  · Customer Incident Response Manager — ElevenLabs
+  …另有 6 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
