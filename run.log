@@ -23,36 +23,34 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
-  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
-  [HR4YOU:Rodenstock GmbH] 增量(17个已知 + 前探40),共 57 次请求
+  [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
+  [OK] NCR GmbH (workday)
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
   拿到 1322 条
 
-过滤后 66 / 3122 条符合关键词+地点
+过滤后 60 / 3122 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 18 条(宽松模式,其余保留)
 
-★ 新职位 21 条
-  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
-  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
-  · Business Development Manager:in — VF Nutrition GmbH
-  · Forward Deployed Engineering Manager — Auterion
-  · Solutions Manager - German Fluency — Zip
-  · Manager GxP & Digital Transformation | Life Sciences (all ge — AdEx Beratungs GmbH
-  · AI & Project Manager (m/w/d) — Alphapet Ventures GmbH
-  · Software Engineering Manager - Search Relevance - Elasticsea — Elastic
-  · Accounting Manager – Accounts Payable (all genders) — Glow25
-  · Store Manager (w/m/d) — Mmaah Berlin GmbH
-  · Qualitätsmanager/in (m/w/d) im Customer Service mit 100% Hom — hey contact heroes GmbH
-  · Senior Business Development Manager (m/w/d) Software Enginee — Windhoff Group
-  · Delivery Manager (m/w/d) — FourEnergy GmbH
-  · Senior Program Manager (Product Development) — Vertical Compute
-  · Customer Incident Response Manager — ElevenLabs
-  …另有 6 条
+★ 新职位 15 条
+  · Senior Consultant / Manager Data Foundation — Xebiadach
+  · Business Development Manager - Data Centre & Cloud Infrastru — Huzzle
+  · Senior PR Manager, Europe (m/w/d) — gympass
+  · Founding Product Manager (German-speaking) — Bowatt
+  · Projektleiter Datacenter Elektrotechnik (m/w/d) — Hypertrics GmbH
+  · Principal Consultant* - Project Manager Credit and Capital M — capco
+  · Principal Consultant* - Project Manager Credit and Capital M — capco
+  · Principal Consultant* – Project Manager Core Banking — capco
+  · Principal Consultant* – Project Manager Core Banking — capco
+  · Principal Consultant* - Business Analyst / Project Manager P — capco
+  · Principal Consultant* - Business Analyst / Project Manager P — capco
+  · Technical Project Manager (EMEA) — Constructor
+  · Technical Project Manager (AMER) — Constructor
+  · Product Manager - AI & Capabilities — Vesoma
+  · Reference Design Technical Programme Manager — Volta
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
