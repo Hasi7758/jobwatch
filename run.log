@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1800 条
+  拿到 1776 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,34 +23,26 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
+  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [OK] NCR GmbH (workday)
+  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
   拿到 1322 条
 
-过滤后 60 / 3122 条符合关键词+地点
+过滤后 61 / 3098 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 18 条(宽松模式,其余保留)
 
-★ 新职位 15 条
-  · Senior Consultant / Manager Data Foundation — Xebiadach
-  · Business Development Manager - Data Centre & Cloud Infrastru — Huzzle
-  · Senior PR Manager, Europe (m/w/d) — gympass
-  · Founding Product Manager (German-speaking) — Bowatt
-  · Projektleiter Datacenter Elektrotechnik (m/w/d) — Hypertrics GmbH
-  · Principal Consultant* - Project Manager Credit and Capital M — capco
-  · Principal Consultant* - Project Manager Credit and Capital M — capco
-  · Principal Consultant* – Project Manager Core Banking — capco
-  · Principal Consultant* – Project Manager Core Banking — capco
-  · Principal Consultant* - Business Analyst / Project Manager P — capco
-  · Principal Consultant* - Business Analyst / Project Manager P — capco
-  · Technical Project Manager (EMEA) — Constructor
-  · Technical Project Manager (AMER) — Constructor
-  · Product Manager - AI & Capabilities — Vesoma
-  · Reference Design Technical Programme Manager — Volta
+★ 新职位 6 条
+  · Senior Project Manager : Avionics, GNC & Flight Software — The Exploration Company
+  · Business Automation & AI Manager (all genders) — Foodji GmbH
+  · E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO — Sectionheroes
+  · Manager, Forward Deployed Engineering — databricks
+  · Disputes & Chargebacks Manager — Vio
+  · Product Manager - UK Emerging Payments — Form3
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
