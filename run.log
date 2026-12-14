@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1776 条
+  拿到 1782 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -31,18 +31,21 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1322 条
+  拿到 1323 条
 
-过滤后 61 / 3098 条符合关键词+地点
+过滤后 56 / 3105 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 18 条(宽松模式,其余保留)
 
-★ 新职位 6 条
-  · Senior Project Manager : Avionics, GNC & Flight Software — The Exploration Company
-  · Business Automation & AI Manager (all genders) — Foodji GmbH
-  · E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO — Sectionheroes
-  · Manager, Forward Deployed Engineering — databricks
-  · Disputes & Chargebacks Manager — Vio
-  · Product Manager - UK Emerging Payments — Form3
+★ 新职位 9 条
+  · Engineering Manager, Enterprise Delivery — Workmotion
+  · Senior E-Commerce Manager / Lead E-Commerce Shopware 6 — raucherpause.de
+  · AI Manager (m/w/d) — Cyrus Digital GmbH
+  · AI Operations Manager (m/w/d) — Cyrus Digital GmbH
+  · E-Commerce Manager (m/w/d) – Shopify, Amazon & TikTok Shop | — Lini’s Bites
+  · Senior HR Manager:in (m/w/d) — encosa energy GmbH
+  · Lead Product Manager-Fleet Vertical (Europe) — chargepoint
+  · Relationship Manager (m/w/d) — OPUS ONE Recruitment GmbH
+  · Senior Business Intelligence Manager - Pricing (m/f/x) — FINN
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
