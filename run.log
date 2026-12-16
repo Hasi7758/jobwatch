@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1785 条
+  拿到 1800 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,35 +23,35 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
-  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
-  [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
+  [HR4YOU:Rodenstock GmbH] 增量(14个已知 + 前探40),共 54 次请求
   [OK] Rodenstock GmbH (hr4you)
   [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1323 条
+  拿到 1318 条
 
-过滤后 51 / 3108 条符合关键词+地点
+过滤后 64 / 3118 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 16 条(宽松模式,其余保留)
+IG Metall 雇主命中 15 条(宽松模式,其余保留)
 
-★ 新职位 15 条
-  · Senior Technical Success Manager — Snyk
+★ 新职位 20 条
   · Senior Product Manager (m/f/d) — Alphapet Ventures GmbH
-  · Senior Product Manager (m/f/d) — Alphapet Ventures GmbH
-  · Engineering Manager Embedded — Qwello.eu
-  · Senior Programme Manager — Hypersonica
-  · Senior Microsoft Change Manager (m/w/d) — mi.ro Personalvermittlung
-  · Solutions Manager EMEA - Lifecycle & Professional Services — TES AMM Central Europe GmbH
-  · Senior Merchant Success Manager — Shipbobinc
-  · Sr. Product Manager — Contentstack
-  · Senior Manager, Constructability — Volta
-  · Senior FP&A Manager (m/f/d) — Roadsurfer
-  · Senior Creative Project Manager — INDG
-  · Risk Manager (m/w/d) — OPUS ONE Recruitment GmbH
-  · Senior Project Manager - UK & Europe — Avk
-  · Senior Manager, Solutions Engineering (UK) — Gomotive
+  · AI & Project Manager (m/w/d) — Alphapet Ventures GmbH
+  · E-Commerce Manager (m/w/d) Onlineshop und digitales Wachstum — Pets Nature GmbH
+  · Projektmanager E-Commerce (m/w/d) — Uplifts GmbH: Shopify-/ CRO-Ag
+  · Staff Product Manager, Authentication — gitlab
+  · Senior Renewals Manager - Germany — gitlab
+  · Senior Renewals Manager - France — gitlab
+  · Senior Renewals Manager - Germany — gitlab
+  · Senior Renewals Manager - France — gitlab
+  · Senior Renewals Manager - Germany — gitlab
+  · Senior Renewals Manager - France — gitlab
+  · Product Manager (all genders) - IoT Platform — Wemolo
+  · Engineering Manager - Data Platform (m/f/d) — autoscout24
+  · Strategy and Business Development Manager — Proxima Fusion GmbH
+  · Risk and Change Manager - Alpha Delivery PMO — Proxima Fusion GmbH
+  …另有 5 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
