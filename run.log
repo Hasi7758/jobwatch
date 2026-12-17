@@ -23,6 +23,7 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
+  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(14个已知 + 前探40),共 54 次请求
   [OK] Rodenstock GmbH (hr4you)
@@ -30,28 +31,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1318 条
+  拿到 1317 条
 
-过滤后 64 / 3118 条符合关键词+地点
+过滤后 65 / 3117 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 15 条(宽松模式,其余保留)
+IG Metall 雇主命中 14 条(宽松模式,其余保留)
 
-★ 新职位 20 条
-  · Senior Product Manager (m/f/d) — Alphapet Ventures GmbH
-  · AI & Project Manager (m/w/d) — Alphapet Ventures GmbH
-  · E-Commerce Manager (m/w/d) Onlineshop und digitales Wachstum — Pets Nature GmbH
-  · Projektmanager E-Commerce (m/w/d) — Uplifts GmbH: Shopify-/ CRO-Ag
-  · Staff Product Manager, Authentication — gitlab
-  · Senior Renewals Manager - Germany — gitlab
-  · Senior Renewals Manager - France — gitlab
-  · Senior Renewals Manager - Germany — gitlab
-  · Senior Renewals Manager - France — gitlab
-  · Senior Renewals Manager - Germany — gitlab
-  · Senior Renewals Manager - France — gitlab
-  · Product Manager (all genders) - IoT Platform — Wemolo
-  · Engineering Manager - Data Platform (m/f/d) — autoscout24
-  · Strategy and Business Development Manager — Proxima Fusion GmbH
-  · Risk and Change Manager - Alpha Delivery PMO — Proxima Fusion GmbH
-  …另有 5 条
+★ 新职位 17 条
+  · Project Manager - Applied AI — Vesoma
+  · Procurement Manager -ECLSS/TCS — The Exploration Company
+  · Senior Technical Program Manager I — Axon
+  · Technical Program Manager — Rhoda Ai
+  · Business Development Manager – Dual Use (all genders) — væridion
+  · Commercial Project Manager (m/f/d) | German Required — Yoummday
+  · Bid Manager (m/f/d) | German Required — Yoummday
+  · Senior Operations Manager, Complaints — Monzo
+  · Senior Manager, Programs - Global Expansion and New Initiati — Affirm
+  · Manager, Machine Learning Engineering, Checkout — Affirm
+  · Project Manager / Solutions Architect (m/w/d) — A2Mac1
+  · Engineering Manager, Infrastructure & Operations (all gender — Distribusion Technologies
+  · Lead Technical Product Manager, Rail Integrations (all gende — Distribusion Technologies
+  · Client Success Manager - 100% Remote (m/w/d) — Digistore24
+  · Lead Product Manager — Xdesign
+  …另有 2 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
