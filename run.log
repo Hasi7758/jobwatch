@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1800 条
+  拿到 1771 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -31,28 +31,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1317 条
+  拿到 1330 条
 
-过滤后 65 / 3117 条符合关键词+地点
+过滤后 56 / 3101 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 14 条(宽松模式,其余保留)
+IG Metall 雇主命中 16 条(宽松模式,其余保留)
 
-★ 新职位 17 条
-  · Project Manager - Applied AI — Vesoma
-  · Procurement Manager -ECLSS/TCS — The Exploration Company
-  · Senior Technical Program Manager I — Axon
-  · Technical Program Manager — Rhoda Ai
-  · Business Development Manager – Dual Use (all genders) — væridion
-  · Commercial Project Manager (m/f/d) | German Required — Yoummday
-  · Bid Manager (m/f/d) | German Required — Yoummday
-  · Senior Operations Manager, Complaints — Monzo
-  · Senior Manager, Programs - Global Expansion and New Initiati — Affirm
-  · Manager, Machine Learning Engineering, Checkout — Affirm
-  · Project Manager / Solutions Architect (m/w/d) — A2Mac1
-  · Engineering Manager, Infrastructure & Operations (all gender — Distribusion Technologies
-  · Lead Technical Product Manager, Rail Integrations (all gende — Distribusion Technologies
-  · Client Success Manager - 100% Remote (m/w/d) — Digistore24
-  · Lead Product Manager — Xdesign
-  …另有 2 条
+★ 新职位 19 条
+  · Senior IP Manager/ IP Professional (m/f/d) — Agilerobotsse
+  · Consulting Manager - Financial Services / Data & AI (m/f/d) — Alaika
+  · Senior Manager, Data, UK — eucalyptus
+  · Engineering Manager, Architecture Engineering: Async — gitlab
+  · Engineering Manager, Architecture Engineering — gitlab
+  · Manager, Professional Services Engineers, EMEA — gitlab
+  · Senior IT-Projektleiter Student Management System (22189 / 1 — IQ Plus AG
+  · Technical Program Manager, Software — Swarmaero
+  · Senior Category Manager, Home EU — Quince
+  · Investment Manager - Early Stage Ventures (m/f/d) — Viessmann
+  · E-Commerce & Operations Manager — Pahle GmbH
+  · Engineering Manager - Performance & Reliability — feedzai
+  · Senior Field Support Manager -  (m/f/d) — TYTAN Technologies GmbH
+  · Data Engineering Manager — All Your BI
+  · Configuration Manager (m/w/d) — Large Space Structures GmbH
+  …另有 4 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
