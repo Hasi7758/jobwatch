@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1771 条
+  拿到 1787 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,7 +23,6 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
-  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(14个已知 + 前探40),共 54 次请求
   [OK] Rodenstock GmbH (hr4you)
@@ -31,28 +30,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1330 条
+  拿到 1334 条
 
-过滤后 56 / 3101 条符合关键词+地点
+过滤后 66 / 3121 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 16 条(宽松模式,其余保留)
+IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 19 条
-  · Senior IP Manager/ IP Professional (m/f/d) — Agilerobotsse
-  · Consulting Manager - Financial Services / Data & AI (m/f/d) — Alaika
-  · Senior Manager, Data, UK — eucalyptus
-  · Engineering Manager, Architecture Engineering: Async — gitlab
-  · Engineering Manager, Architecture Engineering — gitlab
-  · Manager, Professional Services Engineers, EMEA — gitlab
-  · Senior IT-Projektleiter Student Management System (22189 / 1 — IQ Plus AG
-  · Technical Program Manager, Software — Swarmaero
-  · Senior Category Manager, Home EU — Quince
-  · Investment Manager - Early Stage Ventures (m/f/d) — Viessmann
-  · E-Commerce & Operations Manager — Pahle GmbH
-  · Engineering Manager - Performance & Reliability — feedzai
-  · Senior Field Support Manager -  (m/f/d) — TYTAN Technologies GmbH
-  · Data Engineering Manager — All Your BI
-  · Configuration Manager (m/w/d) — Large Space Structures GmbH
-  …另有 4 条
+★ 新职位 30 条
+  · Senior Technical Success Manager — Snyk
+  · Contract Manager — The Exploration Company
+  · Senior Business Development Manager — CesiumAstro
+  · (Senior) Project Manager – Grant Projects (all genders) — væridion
+  · Senior Manager, Document Control — Volta
+  · Product Manager — SkyCell AG
+  · Senior Manager, Compliance Risk Assessment — Asm
+  · Senior Product Manager — Finom
+  · (Senior) Manager M&A & Corporate Development (m/f/d) — Yoummday
+  · IT-Projektmanager – Projektcontrolling & Qualitätssicherung  — virtual7 GmbH
+  · Business Automation & AI Manager (all genders) — Foodji GmbH
+  · Facilities Manager — Se3
+  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
+  · HSE Manager (m/w/d) — MY Humancapital GmbH
+  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
+  …另有 15 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
