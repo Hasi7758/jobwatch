@@ -23,35 +23,31 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
+  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(14个已知 + 前探40),共 54 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
+  [OK] NCR GmbH (workday)
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1334 条
+  拿到 1333 条
 
-过滤后 66 / 3121 条符合关键词+地点
+过滤后 64 / 3120 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 19 条(宽松模式,其余保留)
+IG Metall 雇主命中 18 条(宽松模式,其余保留)
 
-★ 新职位 30 条
-  · Senior Technical Success Manager — Snyk
-  · Contract Manager — The Exploration Company
-  · Senior Business Development Manager — CesiumAstro
-  · (Senior) Project Manager – Grant Projects (all genders) — væridion
-  · Senior Manager, Document Control — Volta
-  · Product Manager — SkyCell AG
-  · Senior Manager, Compliance Risk Assessment — Asm
-  · Senior Product Manager — Finom
-  · (Senior) Manager M&A & Corporate Development (m/f/d) — Yoummday
-  · IT-Projektmanager – Projektcontrolling & Qualitätssicherung  — virtual7 GmbH
-  · Business Automation & AI Manager (all genders) — Foodji GmbH
-  · Facilities Manager — Se3
-  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
-  · HSE Manager (m/w/d) — MY Humancapital GmbH
-  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
-  …另有 15 条
+★ 新职位 11 条
+  · Product Owner – Trust Services (eIDAS2, EUDI Wallet & Trust  — idnow
+  · (Senior) Business Development Manager (m/f/x) — FINN
+  · Engineering Manager, Business Technology  (m/f/d) — autoscout24
+  · Product Manager* – Artificial Intelligence — capco
+  · Product Manager* – Artificial Intelligence — capco
+  · Product Manager* – Artificial Intelligence — capco
+  · Product Manager* – Artificial Intelligence — capco
+  · Product Manager – Autonomous Robots (m/f/d) — RobCo
+  · Senior Professional Services Project Manager (EMEA) — gitlab
+  · Engineering Manager, SSCS: Supply Chain — gitlab
+  · Expression of Interest – Contractor Engagement – BIM Informa — Bakerhicks
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
