@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1787 条
+  拿到 1788 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -25,29 +25,25 @@
   [OK] Knorr-Bremse (successfactors)
   [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
-  [HR4YOU:Rodenstock GmbH] 增量(14个已知 + 前探40),共 54 次请求
+  [HR4YOU:Rodenstock GmbH] 增量(13个已知 + 前探40),共 53 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [OK] NCR GmbH (workday)
+  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1333 条
+  拿到 1334 条
 
-过滤后 64 / 3120 条符合关键词+地点
+过滤后 62 / 3122 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 18 条(宽松模式,其余保留)
+IG Metall 雇主命中 17 条(宽松模式,其余保留)
 
-★ 新职位 11 条
-  · Product Owner – Trust Services (eIDAS2, EUDI Wallet & Trust  — idnow
-  · (Senior) Business Development Manager (m/f/x) — FINN
-  · Engineering Manager, Business Technology  (m/f/d) — autoscout24
-  · Product Manager* – Artificial Intelligence — capco
-  · Product Manager* – Artificial Intelligence — capco
-  · Product Manager* – Artificial Intelligence — capco
-  · Product Manager* – Artificial Intelligence — capco
-  · Product Manager – Autonomous Robots (m/f/d) — RobCo
-  · Senior Professional Services Project Manager (EMEA) — gitlab
-  · Engineering Manager, SSCS: Supply Chain — gitlab
-  · Expression of Interest – Contractor Engagement – BIM Informa — Bakerhicks
+★ 新职位 7 条
+  · Process & Solutions Manager (m/w/d) — Pixida Group
+  · Senior Product Manager — Shopfully
+  · Senior Product Manager — Shopfully
+  · Staff Technical Program Manager (f/m/d) — Orbem
+  · Tracking & Web Analytics Manager:in (m/w/d) - München — Onlinebirdsgmbh
+  · Engineering Manager — Finom
+  · Senior Product Manager — Cosuno
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
