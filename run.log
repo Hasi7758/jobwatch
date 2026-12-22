@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1788 条
+  拿到 1798 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -31,19 +31,28 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1334 条
+  拿到 1348 条
 
-过滤后 62 / 3122 条符合关键词+地点
+过滤后 64 / 3146 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 17 条(宽松模式,其余保留)
+IG Metall 雇主命中 18 条(宽松模式,其余保留)
 
-★ 新职位 7 条
-  · Process & Solutions Manager (m/w/d) — Pixida Group
-  · Senior Product Manager — Shopfully
-  · Senior Product Manager — Shopfully
-  · Staff Technical Program Manager (f/m/d) — Orbem
-  · Tracking & Web Analytics Manager:in (m/w/d) - München — Onlinebirdsgmbh
-  · Engineering Manager — Finom
-  · Senior Product Manager — Cosuno
+★ 新职位 16 条
+  · Senior Projektmanager*in (f/m/d) — Moby Digg GmbH
+  · E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO — Sectionheroes
+  · Head of Finance/ Senior Manager Finance & Special Projects ( — CUJU
+  · Staff Product Manager – Firefox Enterprise — mozilla
+  · Staff Product Manager – Firefox Enterprise — mozilla
+  · Senior Product Manager, Platform — Nscaleoperationsukltd
+  · Principal Product Manager, AI Software Factory — gitlab
+  · Staff Product Manager — okta
+  · (Senior) Manager, CMC Analytical Development, International — Bridgebio
+  · Staff Product Manager – Firefox Enterprise — mozilla
+  · Senior CRM Manager (m/w/d) — A-LEVEL
+  · Executive Assistant & Business Operations Manager (m/w/d) — nanacom Kommunikationskollekti
+  · Projektmanager Finanzwesen SAP (m/w/d) — MY Humancapital GmbH
+  · ProjektmanagerIn Messe & Eventpromotion REVO GmbH · Unit REV — REVO GmbH
+  · Sr Product Manager - SRM Module (H/F) — Ivalua
+  …另有 1 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
