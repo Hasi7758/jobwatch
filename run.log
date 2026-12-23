@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1798 条
+  拿到 1795 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -25,34 +25,29 @@
   [OK] Knorr-Bremse (successfactors)
   [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
-  [HR4YOU:Rodenstock GmbH] 增量(13个已知 + 前探40),共 53 次请求
+  [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
   [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1348 条
+  拿到 1358 条
 
-过滤后 64 / 3146 条符合关键词+地点
+过滤后 54 / 3153 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 18 条(宽松模式,其余保留)
+IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 16 条
-  · Senior Projektmanager*in (f/m/d) — Moby Digg GmbH
-  · E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO — Sectionheroes
-  · Head of Finance/ Senior Manager Finance & Special Projects ( — CUJU
-  · Staff Product Manager – Firefox Enterprise — mozilla
-  · Staff Product Manager – Firefox Enterprise — mozilla
-  · Senior Product Manager, Platform — Nscaleoperationsukltd
-  · Principal Product Manager, AI Software Factory — gitlab
-  · Staff Product Manager — okta
-  · (Senior) Manager, CMC Analytical Development, International — Bridgebio
-  · Staff Product Manager – Firefox Enterprise — mozilla
-  · Senior CRM Manager (m/w/d) — A-LEVEL
-  · Executive Assistant & Business Operations Manager (m/w/d) — nanacom Kommunikationskollekti
-  · Projektmanager Finanzwesen SAP (m/w/d) — MY Humancapital GmbH
-  · ProjektmanagerIn Messe & Eventpromotion REVO GmbH · Unit REV — REVO GmbH
-  · Sr Product Manager - SRM Module (H/F) — Ivalua
-  …另有 1 条
+★ 新职位 11 条
+  · Senior Product Manager (all genders) - Core Parking Platform — Wemolo
+  · Senior Product Manager (m/f/d) — Hilobyaktiia
+  · Event Manager — Proxima Fusion GmbH
+  · Senior Product Manager (m/f/d) — Hilobyaktiia
+  · Senior Product Manager (Product Operations and Analytics) -  — Elastic
+  · AI Coach & Product Owner – Generative KI (w/m/d) — Right Search
+  · Business Development Manager (m/w/d) – Energy Tech Startup — RIZM
+  · Site Project Manager - UK — Avk
+  · Project Manager - UK& Europe — Avk
+  · Senior Product Manager (Product Operations and Analytics) -  — Elastic
+  · Projektmanager Corporate Events (m/w/d) — Knorr-Bremse
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
