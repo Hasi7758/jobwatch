@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1800 条
+  拿到 1778 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -31,26 +31,23 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1284 条
+  拿到 1361 条
 
-过滤后 39 / 3084 条符合关键词+地点
+过滤后 55 / 3139 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
-IG Metall 雇主命中 5 条(宽松模式,其余保留)
+IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 14 条
-  · Country Manager - Germany (Shift) — Microagi
-  · Product Manager - UK Emerging Payments — Form3
-  · Manager, Quality Assurance Operations — Bridgebio
-  · Senior FinCrime Risk Manager — Finom
-  · ​Senior Manager, Strategic Partner Accounts — gympass
-  · Senior Manager:in Regulatorik & Informationssicherheit (w/m/ — Valova
-  · Senior Consultant*/ Manager* - Insurance (m/w/d) — capco
-  · Engineering Manager, Trigger and Catalogue — gitlab
-  · Senior Product Manager – Billing & Revenue Cycle Management — Sunrise Group
-  · Senior Product Manager, Platform & Data — Ddome
-  · Business Automation & AI Manager (all genders) — Foodji GmbH
-  · Projektleitung-/management (m/w/d) im Bereich Photovoltaik u — VISPIRON GmbH
-  · Product Manager, Procure-to-Pay — Zone & Co
-  · Senior Consultant/Manager - Sécurité Financière & Conformité — capco
+★ 新职位 11 条
+  · Endear - Product Manager — Eleve Talent
+  · Infrastructure Program Manager — Proxima Fusion GmbH
+  · Senior People Operations Manager (all genders) – befristet a — teccle group GmbH
+  · Senior Product Solution Manager — Motork
+  · Senior Product Manager: Agent Tools — Constructor
+  · Implementation Manager — Everfield
+  · Senior Project Manager - Med Comms — Realchemistry
+  · Senior Technical Project Manager — Coveoen
+  · Senior Manager, Netherlands Hub — Coreweaveu
+  · Product Manager — nCino, Inc.
+  · Senior Manager, External Communications — Elastic
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
