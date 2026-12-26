@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1778 条
+  拿到 1747 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -27,27 +27,32 @@
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [OK] NCR GmbH (workday)
+  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1361 条
+  拿到 1360 条
 
-过滤后 55 / 3139 条符合关键词+地点
+过滤后 68 / 3107 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 11 条
-  · Endear - Product Manager — Eleve Talent
-  · Infrastructure Program Manager — Proxima Fusion GmbH
-  · Senior People Operations Manager (all genders) – befristet a — teccle group GmbH
-  · Senior Product Solution Manager — Motork
-  · Senior Product Manager: Agent Tools — Constructor
-  · Implementation Manager — Everfield
-  · Senior Project Manager - Med Comms — Realchemistry
-  · Senior Technical Project Manager — Coveoen
-  · Senior Manager, Netherlands Hub — Coreweaveu
-  · Product Manager — nCino, Inc.
-  · Senior Manager, External Communications — Elastic
+★ 新职位 18 条
+  · Paid Social & Analytics Manager (m/w/d) — everdrop GmbH
+  · Project Manager - Data Science Integrations — Constructor
+  · Manager, Forward Deployed Engineering — anthropic
+  · Project Manager EMEA, Production — LILT (Production)
+  · Projektmanager Finanzwesen SAP (m/w/d) — MY Humancapital GmbH
+  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
+  · Manager, Developer Advocacy, EMEA — Temporal Technologies
+  · Group Product Manager 🇫🇷 — Pennylane SAS
+  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
+  · HSE Manager (m/w/d) — MY Humancapital GmbH
+  · Senior Paid Social Manager – Meta Ads (m/w/d) — frisk Media GmbH
+  · Senior Technical Product Manager - Inference Platform — Nebius
+  · Senior AI Product Manager - Product & Experience — capco
+  · Principal Consultant (Senior Manager) - Non-Financial / Oper — capco
+  · Principal Consultant (Senior Manager) - Cyber — capco
+  …另有 3 条
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
