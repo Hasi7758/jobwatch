@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1747 条
+  拿到 1756 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,7 +23,6 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
-  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
@@ -33,26 +32,13 @@
   [OK] manroland Goss web systems GmbH (recruitee)
   拿到 1360 条
 
-过滤后 68 / 3107 条符合关键词+地点
+过滤后 69 / 3116 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 18 条
-  · Paid Social & Analytics Manager (m/w/d) — everdrop GmbH
-  · Project Manager - Data Science Integrations — Constructor
-  · Manager, Forward Deployed Engineering — anthropic
-  · Project Manager EMEA, Production — LILT (Production)
-  · Projektmanager Finanzwesen SAP (m/w/d) — MY Humancapital GmbH
-  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
-  · Manager, Developer Advocacy, EMEA — Temporal Technologies
-  · Group Product Manager 🇫🇷 — Pennylane SAS
-  · Projektleiter Hochbau (m/w/d) — MY Humancapital GmbH
-  · HSE Manager (m/w/d) — MY Humancapital GmbH
-  · Senior Paid Social Manager – Meta Ads (m/w/d) — frisk Media GmbH
-  · Senior Technical Product Manager - Inference Platform — Nebius
-  · Senior AI Product Manager - Product & Experience — capco
-  · Principal Consultant (Senior Manager) - Non-Financial / Oper — capco
-  · Principal Consultant (Senior Manager) - Cyber — capco
-  …另有 3 条
+★ 新职位 3 条
+  · First Line Manager (all genders) — Lio
+  · Executive Assistant & Business Operations Manager (m/w/d) — nanacom Kommunikationskollekti
+  · Senior Project Manager (Intralogistics and Robotics) — Nomagic
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
