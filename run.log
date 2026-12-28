@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1756 条
+  拿到 1736 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,6 +23,7 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
+  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
@@ -30,15 +31,17 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1360 条
+  拿到 1362 条
 
-过滤后 69 / 3116 条符合关键词+地点
+过滤后 65 / 3098 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 3 条
-  · First Line Manager (all genders) — Lio
-  · Executive Assistant & Business Operations Manager (m/w/d) — nanacom Kommunikationskollekti
-  · Senior Project Manager (Intralogistics and Robotics) — Nomagic
+★ 新职位 5 条
+  · Relationship Manager (m/w/d) — OPUS ONE Recruitment GmbH
+  · Senior Configuration Manager (All Genders) — Skdse
+  · Senior Manager, Indirect Procurement — Nscaleoperationsukltd
+  · 1279 | Technical Project Manager / Technical Lead — Intetics 2
+  · Global Product Manager - Machine Vision (m/f/d) — Vision Markets - Your global g
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
