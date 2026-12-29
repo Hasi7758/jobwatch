@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1736 条
+  拿到 1701 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -31,17 +31,20 @@
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1362 条
+  拿到 1357 条
 
-过滤后 65 / 3098 条符合关键词+地点
+过滤后 60 / 3058 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 19 条(宽松模式,其余保留)
 
-★ 新职位 5 条
-  · Relationship Manager (m/w/d) — OPUS ONE Recruitment GmbH
-  · Senior Configuration Manager (All Genders) — Skdse
-  · Senior Manager, Indirect Procurement — Nscaleoperationsukltd
-  · 1279 | Technical Project Manager / Technical Lead — Intetics 2
-  · Global Product Manager - Machine Vision (m/f/d) — Vision Markets - Your global g
+★ 新职位 8 条
+  · Product Owner Content (m/w/d) — MatchWave
+  · Senior Technical Project Manager — mongodb
+  · Senior CRM & Lifecycle Manager — Cosuno
+  · Senior Office & Workplace Manager (m/f/d) — limehome
+  · Business Automation & AI Manager (all genders) — Foodji GmbH
+  · People & Culture Manager (f/m/d) — Plantura GmbH
+  · (Senior) Business Development Manager — Klink Labs
+  · Senior Product Manager — Affirm
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
