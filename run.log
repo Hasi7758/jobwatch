@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1656 条
+  拿到 1592 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -23,27 +23,30 @@
   [OK] Steadforce GmbH (personio)
   [失败] Airbus (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs
   [OK] Knorr-Bremse (successfactors)
-  [BMW] 代理不可用,本次跳过
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(16个已知 + 前探40),共 56 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
+  [OK] NCR GmbH (workday)
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
-  拿到 1358 条
+  拿到 1359 条
 
-过滤后 54 / 3014 条符合关键词+地点
+过滤后 53 / 2951 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 20 条(宽松模式,其余保留)
 
-★ 新职位 7 条
-  · Risk Manager (m/w/d) — OPUS ONE Recruitment GmbH
-  · Project Manager (m/w/d) — robominds GmbH
-  · Operational Service Excellence Manager — Radiant
-  · Product Manager - UK Emerging Payments — Form3
-  · Systems Engineering Manager, UK Government and Public Sector — purestorage
-  · Design Leader (Senior Design Manager) - Narvik Campus — Nscaleoperationsukltd
-  · Project Manager (Contractor, part-time) - French-speaking — P1 Security
+★ 新职位 11 条
+  · Product Manager (m/w/d) – helloTESS! — Everfield
+  · Manager, Forward Deployed Engineering - Munich — OpenAI
+  · Senior Manager, Paid Social — Quince
+  · Senior CRM Lifecycle + Journeys Manager — Quince
+  · 🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Re — ANGEHEUERT GmbH
+  · 🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Re — ANGEHEUERT GmbH
+  · DevEx Engineering Manager — prolific
+  · Senior Design Manager — Pennylane SAS
+  · (Senior) Category Manager (m/f/d) — limehome
+  · Technical Quality Assurance Manager — Bromcom Computers Plc
+  · Management Consultant - Manager/Senior Manager - Munich — Efficioconsulting
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
