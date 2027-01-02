@@ -1,7 +1,7 @@
 抓取联邦劳动局…
   拿到 0 条
 抓取 arbeitnow…
-  拿到 1566 条
+  拿到 1556 条
 抓取公司 ATS…
   [OK] Webasto (personio)
   [OK] Brainlab (smartrecruiters)
@@ -27,23 +27,24 @@
   [OK] BMW Group (bmw)
   [HR4YOU:Rodenstock GmbH] 增量(15个已知 + 前探40),共 55 次请求
   [OK] Rodenstock GmbH (hr4you)
-  [失败] NCR GmbH (workday): HTTPError 429 Client Error: Too Many Requests for url: https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs
+  [OK] NCR GmbH (workday)
   [OK] Heilind Electronics GmbH (recruitee)
   [失败] Kraftanlagen München GmbH (softgarden): HTTPError 404 Client Error: Not Found for url: https://kraftanlagen.softgarden.io/api/rest/frontend/v3/job-postings?limit=200
   [OK] manroland Goss web systems GmbH (recruitee)
   拿到 1359 条
 
-过滤后 48 / 2925 条符合关键词+地点
+过滤后 51 / 2915 条符合关键词+地点
   [白名单] 载入 2430 家 IG Metall 雇主(含 2 条别名)
 IG Metall 雇主命中 20 条(宽松模式,其余保留)
 
-★ 新职位 7 条
-  · Product Manager, Agent Platform — 0G
-  · Senior Communications & Event Manager (m/w/d) – Internationa — UnternehmerTUM gGmbH
-  · Product Manager - Field Service Management (SaaS) — Joblogic
-  · 🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Re — ANGEHEUERT GmbH
-  · 🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT — ANGEHEUERT GmbH
-  · Lead Product Manager — Monzoreferrals
-  · Senior Project Manager, Colocation EMEA — Nscaleoperationsukltd
+★ 新职位 8 条
+  · Senior Commercial Program Manager (m/f/d) — autoscout24
+  · Solution Consulting Manager — Rillet
+  · Mission Operations Manager — Se3
+  · Projektmanager Finanzwesen SAP (m/w/d) — MY Humancapital GmbH
+  · Projektleiter Elektrotechnik (m/w/d) — MY Humancapital GmbH
+  · HSE Manager (m/w/d) — MY Humancapital GmbH
+  · Technical Engineering Manager — Carwow
+  · Senior QA Manager Automation & AI - Fully Remote — SOFTGAMES
 
 报告已生成: /home/runner/work/jobwatch/jobwatch/digest.html
